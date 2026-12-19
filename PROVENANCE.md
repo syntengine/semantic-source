@@ -1,10 +1,10 @@
 # 📑 PROVENANCE REGISTRY & ONTOLOGICAL LINEAGE
 
-> **Resource Type:** Intellectual Capital Formation Model
-> **Resource Title:** Creative Information Theory & 16-Layer Ontology: L-Protocol Core Architecture
+> **Resource Type:** Intellectual Capital Formation Model\
+> **Resource Title:** Creative Information Theory & 16-Layer Ontology: L-Protocol Core Architecture\
 > **Publication Date:** March 31, 2026
 
-> **Issuer & Emergent Ecosystem:** Meta-Systems Design & Syntengine Creatives®
+> **Licensor & Emergent Ecosystem:** Meta-Systems Design & Syntengine Creatives®
 
 ---
 
@@ -20,7 +20,7 @@
     * [Document Source Link](https://www.linkedin.com/posts/syntengine_human-centered-value-formation-model-activity-7404413527467401220-grzI)
 
 ### 2. Multi-Level Architecture Continuity
-* **December 2025 [Namespace Establishment]:** Origination of the Meta-Systems Design namespace (timestamped on December 15, 2025) and subsequent repository-level deployment (timestamped on December 18, 2025). This discipline complements general systems theory and foundational cybernetics, fostering mutually reinforcing linkages to ensure non-linear scale stability within distributed creative environments.
+* **December 2025 [Namespace Establishment]:** Origination of the Meta-Systems Design namespace (timestamped on December 15, 2025) and subsequent repository-level deployment (timestamped on December 18, 2025). This methodology complements general systems theory and foundational cybernetics, fostering mutually reinforcing linkages to ensure non-linear scale stability within distributed creative environments.
     * [Permanent Record](https://perma.cc/S66A-5GMY)
     * [Git Lineage](https://github.com/metasystemsdesign/meta-systems-design-archive)
 
@@ -32,4 +32,4 @@
 * **March 2026 [Initial Release of 16-Layer Ontology]:** Primary deployment of interconnected semantic graphs as Multi-Level Cognitive Ecology, establishing the Cross-Linked Epistemic Network (distributed creative environments, international academic registries, open-cycle value registries, and external social attributions). This approach transitions classical cognitive sociology and cultural dynamics from theoretical descriptions into an actionable network infrastructure specifically designed to enforce semantic continuity and scale value over time through the mutually reinforcing dynamics of *Open-Cycle Value Formation*.
 
 ---
-© 2026 Meta-Systems Design & Syntengine Creatives®. All rights reserved.
+© 2026 Meta-Systems Design & Syntengine Creatives®
